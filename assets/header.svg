@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Wazid Khan</title>
+  <desc id="desc">IIT Goa student. AI, data, and backend engineering. A dark arcade-inspired banner with a pixel controller.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117" />
+      <stop offset="1" stop-color="#111d35" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" />
+      <stop offset="1" stop-color="#a78bfa" />
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#284260" stroke-width="0.6" />
+    </pattern>
+    <clipPath id="rounded"><rect width="1200" height="320" rx="20" /></clipPath>
+  </defs>
+  <g clip-path="url(#rounded)">
+    <rect width="1200" height="320" fill="url(#background)" />
+    <rect x="720" width="480" height="320" fill="url(#grid)" opacity="0.55" />
+    <circle cx="1090" cy="60" r="190" fill="#22d3ee" opacity="0.035" />
+    <circle cx="890" cy="310" r="170" fill="#a78bfa" opacity="0.05" />
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accent)" />
+    <g font-family="'Segoe UI', Arial, sans-serif">
+      <rect x="52" y="43" width="218" height="30" rx="15" fill="#132b38" stroke="#224b5a" />
+      <circle cx="70" cy="58" r="4" fill="#34d399" />
+      <text x="84" y="63" font-size="12" font-weight="600" letter-spacing="2" fill="#91e8f4">LEARN. BUILD. ITERATE.</text>
+      <text x="48" y="153" font-size="69" font-weight="750" letter-spacing="-2" fill="#f0f6fc">Wazid Khan<tspan fill="#22d3ee">.</tspan></text>
+      <text x="53" y="198" font-size="21" fill="#c8d4e5">AI / ML <tspan fill="#637c9c"> / </tspan> Backend <tspan fill="#637c9c"> / </tspan> Data systems</text>
+      <text x="53" y="254" font-size="15" fill="#8da2bf">IIT Goa student</text>
+      <circle cx="187" cy="249" r="2" fill="#637c9c" />
+      <text x="202" y="254" font-size="15" fill="#8da2bf">@Wazidkhan1</text>
+    </g>
+    <g transform="translate(847 84)" shape-rendering="crispEdges">
+      <path d="M40 0 H176 V16 H200 V40 H216 V128 H200 V144 H160 V128 H144 V112 H72 V128 H56 V144 H16 V128 H0 V40 H16 V16 H40Z" fill="#17283f" stroke="#52739c" stroke-width="3" />
+      <path d="M40 0 H176 V16 H40Z" fill="#263d5c" />
+      <path d="M40 48 H56 V32 H72 V48 H88 V64 H72 V80 H56 V64 H40Z" fill="#22d3ee" />
+      <rect x="152" y="40" width="16" height="16" fill="#a78bfa" />
+      <rect x="176" y="64" width="16" height="16" fill="#34d399" />
+      <rect x="124" y="64" width="16" height="16" fill="#fbbf24" />
+      <rect x="152" y="88" width="16" height="16" fill="#f472b6" />
+      <rect x="88" y="88" width="12" height="5" fill="#617b9d" />
+      <rect x="108" y="88" width="12" height="5" fill="#617b9d" />
+    </g>
+    <text x="878" y="270" font-family="Consolas, monospace" font-size="12" letter-spacing="3" fill="#6e87a8">PRESS START TO BUILD</text>
+  </g>
+</svg>
