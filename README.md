@@ -5,8 +5,6 @@
 [![Portfolio](https://img.shields.io/badge/Explore_my_work-Portfolio-22D3EE?style=for-the-badge&labelColor=0D1117)](https://Wazidkhan1.github.io/)
 [![Projects](https://img.shields.io/badge/Browse_my_code-Projects-A78BFA?style=for-the-badge&labelColor=0D1117)](https://github.com/Wazidkhan1?tab=repositories)
 
-### A little code. A little arcade.
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wazidkhan1/Wazidkhan1/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Wazidkhan1/Wazidkhan1/output/github-snake.svg" />
